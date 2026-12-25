@@ -10,9 +10,7 @@
 <meta property="og:image" content="media/ph-star.webp">
 <meta name="theme-color" content="#FF6A56">
 <link rel="icon" href="media/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,500&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="assets/gsap-bundle.min.js" defer></script>
 <style data-polish>
@@ -132,6 +130,39 @@ body *{hyphens:manual}
 .kb-rope{transform:scaleY(.37)}
 @media (min-width:960px){.p-link{align-self:flex-start}.lab-ctl .btn[data-next]{flex:none;padding-inline:30px}.p-kicker{margin-left:34px}}
 html,body{overflow-x:clip}
+/* edges:start */
+.lines .ln{padding-block:.12em;margin-block:-.12em -.06em}
+.spec>*,.two>*{min-width:0}
+.phone .screen{overflow:visible;clip-path:inset(0 round 38px)}
+.h2 .w{padding-block:.14em;margin-block:-.14em}
+@media (prefers-reduced-motion:no-preference){.h2.split:not(.in) .w>span{transform:translateY(132%) rotate(4deg)}}
+@media (prefers-reduced-motion:reduce){.strip.rv,.h2 .w>span,.h2.split .w>span{transform:none}}
+@media (max-width:379px){
+  .spec-big{font-size:min(54px,14.4vw)}
+  .spec-line{gap:10px}.spec-line .mono{font-size:13px;letter-spacing:-.02em}
+  .s-top{flex-direction:column;gap:6px}.s-data{text-align:left}
+  .strip{padding-bottom:18px}
+}
+@media (min-width:600px) and (max-width:959px){
+  .poster h1{font-size:60px}
+  .p-portrait{width:min(56%,400px);right:1%}
+}
+@media (min-width:600px){
+  /* two tapes: flatter, so neither covers the words of the other */
+  .bands{--h:calc(clamp(28px,8vw,56px) + 24px);height:calc(var(--h)*2 + 5vw + 36px)}
+  .m1{top:calc(1.4vw + 14px);transform:rotate(-1.6deg)}
+  .m2{top:calc(var(--h) + 3.9vw + 22px);transform:rotate(1.2deg)}
+  .bands.solo{height:84px}
+}
+@media (min-width:960px){
+  .p-coral{padding:32px 2.4% 32px 10.4%}
+  .poster h1{font-size:min(4.8vw,92px)}
+  .p-kicker{margin-left:0}
+  .p-tag{background:var(--arena)}
+}
+/* tablet: the face stands above the name plate */
+@media (min-width:720px) and (max-width:959px){.stats{grid-template-columns:.3fr 1fr 1.15fr 1.7fr}.st-photo svg{width:min(112%,300px);max-width:none;bottom:22%}}
+/* edges:end */
 </style>
 </head>
 <body>
